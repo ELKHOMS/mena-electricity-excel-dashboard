@@ -4,6 +4,8 @@ An interactive Excel dashboard on how 12 Middle East and North Africa countries 
 
 **[Download the workbook](MENA_Electricity_Dashboard.xlsx)** (opens in Excel, LibreOffice or Google Sheets).
 
+**Live web version:** https://elkhoms-mena-electricity.pages.dev — the same dashboard in the browser, computed with the same definitions as the Excel formulas (`web/calc.js`, checked against the workbook by `tests/test_web.py`). Build it with `python scripts/build_web.py`.
+
 ![Dashboard for Egypt, 2024](docs/images/dashboard.png)
 
 ## What the data says (2024)

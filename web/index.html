@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MENA Electricity Dashboard · live</title>
+<meta name="description" content="How 12 Middle East and North Africa countries make their electricity, 2000-2024. Interactive web version of the Excel dashboard.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>MENA Electricity Dashboard</h1>
+    <p class="sub">How 12 Middle East and North Africa countries make their electricity, 2000-2024. This is the web version of the <a href="MENA_Electricity_Dashboard.xlsx">Excel dashboard</a>: same data, same formulas.</p>
+  </div>
+  <nav><a href="MENA_Electricity_Dashboard.xlsx" class="btn">Download the Excel file</a> <a href="https://github.com/ELKHOMS/mena-electricity-excel-dashboard">Code on GitHub</a></nav>
+</header>
+<section class="inputs">
+  <label>Country <select id="country"></select></label>
+  <label>Year <select id="year"></select></label>
+  <label>Compare with year <select id="compare"></select></label>
+</section>
+<section class="tiles" id="tiles"></section>
+<section class="grid">
+  <div class="card"><h3>Electricity generation and demand (TWh)</h3><canvas id="c-gen"></canvas></div>
+  <div class="card"><h3>Generation by source (TWh)</h3><canvas id="c-mix"></canvas></div>
+  <div class="card"><h3>Renewables share vs the 12-country total</h3><canvas id="c-ren"></canvas></div>
+  <div class="card"><h3 id="cmp-title">Renewables share by country</h3><canvas id="c-cmp"></canvas></div>
+</section>
+<section class="card mix"><h3 id="mix-title">Generation mix</h3><table id="mix"></table></section>
+<footer>Source: Our World in Data, based on Ember and the Energy Institute Statistical Review of World Energy (CC BY 4.0). Built by Anas Elkhamisy · <a href="https://github.com/ELKHOMS">GitHub @ELKHOMS</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
